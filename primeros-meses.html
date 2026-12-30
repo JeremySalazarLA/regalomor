@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Primeros meses, ya siendo novios</title>
+  <link rel="stylesheet" href="primeros-meses.css">
+</head>
+<body>
+  <main class="memory-page">
+    <a class="back-button" href="menu.html" aria-label="Volver al menú principal">← Volver al menú</a>
+    <button class="music-button" type="button" aria-pressed="false" aria-label="Activar música">♫ <span>Activar música</span></button>
+    <audio class="background-music" src="assets/musica2.mp3" autoplay loop preload="auto"></audio>
+
+    <section class="memory-card">
+      <div class="heart" aria-hidden="true">♡</div>
+      <p class="eyebrow">Nuestra historia</p>
+      <h1>Primeros meses, ya siendo novios</h1>
+      <p class="message">
+        Cada foto guarda un pedacito de todo lo bonito que empezamos a vivir juntos.
+      </p>
+      <a class="scroll-cue" href="#galeria">
+        <span aria-hidden="true">↓</span> Desliza para ver nuestros recuerdos
+      </a>
+    </section>
+
+    <section class="gallery-section" id="galeria" aria-labelledby="gallery-title">
+      <p class="eyebrow">Un álbum para nosotros</p>
+      <h2 id="gallery-title">Nuestros recuerdos favoritos</h2>
+      <p class="gallery-intro">Sube JPG, HEIC y videos MOV: las Live Photos con el mismo nombre se agrupan como un recuerdo.</p>
+
+      <label class="upload-button" for="memory-upload">♡ <span>Subir fotos y videos</span></label>
+      <input class="memory-upload" id="memory-upload" type="file" accept="image/*,video/*,.jpg,.jpeg,.png,.webp,.gif,.heic,.heif,.mov,.mp4,.m4v,.webm" multiple>
+      
+      <div class="gallery-controls">
+        <button class="gallery-arrow" type="button" data-direction="prev" aria-label="Foto anterior">←</button>
+        <div class="gallery-count" aria-live="polite"><span class="current-photo">1</span> <span aria-hidden="true">/</span> <span class="total-photos">7</span></div>
+        <button class="gallery-arrow" type="button" data-direction="next" aria-label="Foto siguiente">→</button>
+      </div>
+
+      <div class="photo-gallery" aria-label="Galería de recuerdos" tabindex="0"></div>
+
+      <div class="gallery-dots" role="group" aria-label="Elegir recuerdo"></div>
+    </section>
+    <div class="petal-field" aria-hidden="true"></div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
+  <script src="primeros-meses.js"></script>
+</body>
+</html>
